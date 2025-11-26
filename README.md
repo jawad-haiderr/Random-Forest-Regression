@@ -29,8 +29,9 @@ Applied `StandardScaler` for consistent model performance.
 
 5. Model Evaluation
 
-  R² Score
-  Root Mean Squared Error (RMSE)
+  a) R² Score
+  
+  b) Root Mean Squared Error (RMSE)
 
 Results
 
